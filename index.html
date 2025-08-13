@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .loader {
+            display: block;
+            --height-of-loader: 4px;
+            width: 100px;
+            height: 5px;
+            border-radius: 30px;
+            background-color: rgba(0, 0, 0, 0.2);
+            position: relative;
+            margin: 0 auto;
+            margin-top: 300px;
+        }
+
+        .loader::before {
+            content: "";
+            position: absolute;
+            background: #FE7A36;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 100%;
+            border-radius: 30px;
+            animation: websourcecode 1s ease-in-out infinite;
+            ;
+        }
+
+        @keyframes websourcecode {
+            50% {
+                width: 100%;
+            }
+
+            100% {
+                width: 0;
+                right: 0;
+                left: unset;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="loader"></div>
+</body>
+
+</html>
